@@ -1,5 +1,3 @@
-# 📦 Publish Your Docker App to GHCR (GitHub Container Registry)
-
 This guide walks you through how to:
 
 ✅ Dockerize your app (Flask or Django)
